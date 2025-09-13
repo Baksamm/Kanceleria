@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kancelaria Adwokacka Misiewicz – adw. Cezary Misiewicz, Elbląg</title>
+  <meta name="description" content="Skuteczna pomoc prawna w Elblągu i online. Adwokat Cezary Misiewicz – prawo rodzinne, cywilne, gospodarcze i karne. Umów konsultację telefonicznie lub mailowo." />
+  <meta name="theme-color" content="#0f1a2a" />
+  <meta property="og:title" content="Kancelaria Adwokacka Misiewicz – Skuteczna pomoc prawna" />
+  <meta property="og:description" content="Adwokat Cezary Misiewicz. Szybki kontakt: +48 607 224 875, czarekmisiewicz@gmail.com" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-placeholder.jpg" />
+
+  <!-- Strukturalne dane SEO (schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Kancelaria Adwokacka Misiewicz",
+    "url": "https://twoja-domena.pl",
+    "logo": "https://twoja-domena.pl/logo.png",
+    "image": "https://twoja-domena.pl/zdjecie-zespolu.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. 1 Maja 14",
+      "addressLocality": "Elbląg",
+      "postalCode": "",
+      "addressCountry": "PL"
+    },
+    "telephone": "+48 607 224 875",
+    "email": "czarekmisiewicz@gmail.com",
+    "priceRange": "PLN",
+    "areaServed": "PL",
+    "founder": {"@type": "Person", "name": "adw. Cezary Misiewicz"},
+    "foundingDate": "2025-01-01",
+    "sameAs": []
+  }
+  </script>
+
+  <style>
+    :root{
+      --bg:#0f1a2a;          /* granat */
+      --bg-soft:#132035;     /* jaśniejszy granat */
+      --fg:#f6f7fb;          /* jasny tekst */
+      --muted:#b7c0d1;       /* stonowany tekst */
+      --brand:#c9a44b;       /* złoty akcent */
+      --card:#ffffff;        /* kartki */
+      --line:#e9edf3;        /* linie */
+      --ok:#2e7d32;          /* zielony */
+      --warn:#b00020;        /* czerwony */
+      --shadow:0 10px 30px rgba(0,0,0,.15);
+      --radius:16px;
+      --radius-sm:12px;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;color:#122}
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    .container{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:20px}
+
+    /* NAV */
+    header{position:sticky;top:0;z-index:50;background:rgba(15,26,42,.85);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;color:var(--fg)}
+    .brand{display:flex;gap:12px;align-items:center}
+    .brand__logo{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#f0d889);display:grid;place-items:center;color:#382e07;font-weight:800}
+    .brand__name{font-weight:700;letter-spacing:.3px}
+    .nav__links{display:flex;gap:24px;align-items:center}
+    .nav__links a{opacity:.9}
+    .nav__cta{display:flex;gap:10px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:10px 16px;border-radius:999px;border:1px solid transparent;font-weight:600;line-height:1}
+    .btn--ghost{border-color:rgba(255,255,255,.25);color:var(--fg)}
+    .btn--gold{background:var(--brand);color:#1b1402}
+    .burger{display:none;flex-direction:column;gap:4px}
+    .burger span{width:22px;height:2px;background:var(--fg);display:block}
+
+    /* HERO */
+    .hero{background:radial-gradient(1200px 600px at 70% -10%, rgba(201,164,75,.25), transparent 60%), linear-gradient(180deg,var(--bg),#09101e); color:var(--fg)}
+    .hero__grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:56px 0}
+    .hero h1{font-size:clamp(28px,4.2vw,44px);line-height:1.15;margin:0 0 14px}
+    .hero p{color:var(--muted);margin:0 0 22px;font-size:clamp(15px,2vw,18px)}
+    .hero__badges{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px}
+    .badge{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:13px}
+    .hero__card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+    .hero__card h3{margin:0 0 10px}
+    .hero__keypoints{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+    .kp{background:#f8fafc;border:1px solid var(--line);padding:14px;border-radius:12px;font-size:14px}
+
+    /* SEKCJE */
+    section{padding:56px 0}
+    .section__head{display:flex;align-items:end;justify-content:space-between;margin-bottom:22px}
+    h2{font-size:clamp(22px,3vw,28px);margin:0}
+    .sub{color:#4e5a6c;font-size:14px}
+
+    /* USŁUGI */
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .card p{margin:0;color:#4a5568;font-size:15px}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#f6f2e6;color:#5b490f;font-weight:600;font-size:12px;margin-bottom:10px}
+
+    /* ZESPÓŁ */
+    .team{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .person{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+    .person__img{aspect-ratio:4/3;background:linear-gradient(135deg,#dfe7f4,#b7c0d1)}
+    .person__body{padding:14px}
+    .person__name{font-weight:700}
+    .person__role{color:#6b7280;font-size:14px}
+
+    /* OPINIE */
+    .testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .quote{background:#0f172a;color:#e5e7eb;border-radius:var(--radius);padding:18px;border:1px solid #1e293b}
+    .quote footer{opacity:.8;font-size:13px;margin-top:10px}
+
+    /* CENNIK */
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .price{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+    .price h3{margin:0 0 8px}
+    .price .tag{color:#334155;font-size:13px;margin-bottom:8px}
+    .price .val{font-size:28px;font-weight:800;margin:6px 0}
+    .price ul{margin:10px 0 0 16px}
+
+    /* BLOG */
+    .blog{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .post{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+    .post__img{aspect-ratio:16/9;background:linear-gradient(135deg,#c6d0e1,#e9edf3)}
+    .post__body{padding:14px}
+    .post__meta{font-size:12px;color:#6b7280;margin-bottom:6px}
+
+    /* KONTAKT */
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+    label{display:block;font-weight:600;margin-top:10px}
+    input,textarea{width:100%;padding:10px 12px;border:1px solid #ced6e0;border-radius:10px;margin-top:6px;font-size:15px}
+    textarea{min-height:120px;resize:vertical}
+    .consent{display:flex;gap:10px;align-items:flex-start;margin-top:10px}
+    .consent input{margin-top:3px}
+    .contact .panel{background:#0b1323;color:#cbd5e1;border-radius:var(--radius);padding:18px;border:1px solid #1f2a44}
+    .panel a{color:var(--brand);font-weight:700}
+
+    /* STOPKA */
+    footer{background:#0b1323;color:#cbd5e1;border-top:1px solid #1f2a44;padding:28px 0}
+    .foot{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:20px}
+    .foot h4{margin:0 0 10px}
+    .foot ul{list-style:none;padding:0;margin:0}
+    .foot li{margin:6px 0}
+    .legal{border-top:1px solid #1f2a44;margin-top:16px;padding-top:12px;color:#94a3b8;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+    /* TOAST / GDPR */
+    .toast{position:fixed;inset:auto 12px 12px auto;max-width:360px;background:#101826;color:#e5e7eb;border:1px solid #1f2a44;border-radius:12px;box-shadow:var(--shadow);padding:12px 14px;display:none}
+    .toast.is-open{display:block}
+
+    /* RESPONSYWNOŚĆ */
+    @media (max-width: 960px){
+      .hero__grid{grid-template-columns:1fr}
+      .cards,.team,.testimonials,.pricing,.blog{grid-template-columns:repeat(2,1fr)}
+      .contact{grid-template-columns:1fr}
+      .foot{grid-template-columns:1fr 1fr 1fr}
+    }
+    @media (max-width: 640px){
+      .nav__links{display:none}
+      .burger{display:flex}
+      .cards,.team,.testimonials,.pricing,.blog{grid-template-columns:1fr}
+      .foot{grid-template-columns:1fr}
+      .hero__keypoints{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand" aria-label="Strona główna">
+        <div class="brand__logo" aria-hidden="true">§</div>
+        <div class="brand__name">Kancelaria Adwokacka Misiewicz</div>
+      </a>
+      <nav class="nav__links" aria-label="Główna nawigacja">
+        <a href="#oferta">Oferta</a>
+        <a href="#zespol">Zespół</a>
+        <a href="#opinie">Opinie</a>
+        <a href="#cennik">Cennik</a>
+        <a href="#blog">Blog</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <div class="nav__cta">
+        <a class="btn btn--ghost" href="tel:+48607224875" aria-label="Zadzwoń">Zadzwoń</a>
+        <a class="btn btn--gold" href="#kontakt">Umów konsultację</a>
+        <button class="burger" aria-label="Otwórz menu" aria-controls="mobileMenu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" hidden>
+      <div class="container" style="padding-bottom:12px">
+        <nav style="display:flex;flex-direction:column;gap:10px;color:var(--fg)">
+          <a href="#oferta">Oferta</a>
+          <a href="#zespol">Zespół</a>
+          <a href="#opinie">Opinie</a>
+          <a href="#cennik">Cennik</a>
+          <a href="#blog">Blog</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div>
+        <h1>Skuteczna pomoc prawna w Elblągu<br> z indywidualnym podejściem</h1>
+        <p>adw. <strong>Cezary Misiewicz</strong> reprezentuje klientów w sprawach <strong>rodzinnych, cywilnych, gospodarczych i karnych</strong>. Działamy szybko, rzetelnie i transparentnie.</p>
+        <div class="hero__badges">
+          <span class="badge">Dostępne konsultacje online</span>
+          <span class="badge">Poufność i dyskrecja</span>
+          <span class="badge">Szybki kontakt</span>
+        </div>
+        <div class="nav__cta">
+          <a class="btn btn--gold" href="#kontakt">Umów konsultację</a>
+          <a class="btn btn--ghost" href="#oferta">Zobacz ofertę</a>
+        </div>
+        <div class="hero__keypoints">
+          <div class="kp">Pierwsza analiza sprawy i wstępna wycena.</div>
+          <div class="kp">Możliwość <em>online</em> – wideokonsultacje.</div>
+          <div class="kp">Stały kontakt i raportowanie postępów.</div>
+        </div>
+      </div>
+      <div>
+        <div class="hero__card" role="complementary" aria-label="Szybki kontakt">
+          <h3>Potrzebujesz pilnej pomocy?</h3>
+          <p class="sub">Zadzwoń lub zostaw wiadomość – oddzwonimy najszybciej jak to możliwe.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px">
+            <a class="btn" style="background:#eef2ff;border:1px solid #c7d2fe" href="tel:+48607224875">📞 +48 607 224 875</a>
+            <a class="btn" style="background:#ecfeff;border:1px solid #a5f3fc" href="mailto:czarekmisiewicz@gmail.com">✉️ Napisz e‑mail</a>
+          </div>
+          <form id="quickForm" style="margin-top:12px">
+            <label for="qname">Imię i nazwisko</label>
+            <input id="qname" name="qname" required placeholder="Jan Kowalski" />
+            <label for="qphone">Telefon / E‑mail</label>
+            <input id="qphone" name="qphone" required placeholder="+48… lub adres e‑mail" />
+            <label for="qmsg">Krótki opis sprawy</label>
+            <textarea id="qmsg" name="qmsg" placeholder="Opis…" required></textarea>
+            <div class="consent">
+              <input id="qrodo" type="checkbox" required />
+              <label for="qrodo">Wyrażam zgodę na kontakt w celu obsługi zapytania oraz akceptuję <a href="#polityka">politykę prywatności</a>.</label>
+            </div>
+            <button class="btn btn--gold" type="submit" style="margin-top:10px">Wyślij zapytanie</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section id="oferta">
+    <div class="container">
+      <div class="section__head">
+        <h2>Specjalizacje</h2>
+        <p class="sub">Poniżej najczęstsze obszary, w których wspieramy naszych klientów.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="pill">Prawo rodzinne</span>
+          <h3>Rozwody, alimenty, opieka</h3>
+          <p>Kompleksowe wsparcie w sprawach rozwodowych, ustalenia kontaktów, władzy rodzicielskiej i alimentów. Dyskrecja gwarantowana.</p>
+        </article>
+        <article class="card">
+          <span class="pill">Prawo cywilne</span>
+          <h3>Umowy, odszkodowania, spory</h3>
+          <p>Analiza i przygotowanie umów, reprezentacja w sporach o zapłatę, odszkodowania, naruszenia dóbr osobistych.</p>
+        </article>
+        <article class="card">
+          <span class="pill">Prawo gospodarcze</span>
+          <h3>Obsługa firm</h3>
+          <p>Stała obsługa spółek, negocjacje kontraktów, windykacja należności, compliance oraz RODO.</p>
+        </article>
+        <article class="card">
+          <span class="pill">Prawo karne</span>
+          <h3>Obrona i reprezentacja</h3>
+          <p>Obrona oskarżonych i reprezentacja pokrzywdzonych na każdym etapie postępowania.</p>
+        </article>
+        <article class="card">
+          <span class="pill">Nieruchomości</span>
+          <h3>Najem, spory sąsiedzkie</h3>
+          <p>Wsparcie przy transakcjach, badanie stanu prawnego, zasiedzenie, eksmisje, wspólnoty mieszkaniowe.</p>
+        </article>
+        <article class="card">
+          <span class="pill">Prawo pracy</span>
+          <h3>Umowy, roszczenia, mobbing</h3>
+          <p>Analiza umów, rozwiązania stosunku pracy, spory o wynagrodzenie, wypadki przy pracy.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZESPÓŁ -->
+  <section id="zespol" style="background:#f8fafc">
+    <div class="container">
+      <div class="section__head">
+        <h2>Nasz zespół</h2>
+        <p class="sub">Doświadczenie i indywidualne podejście do każdej sprawy.</p>
+      </div>
+      <div class="team">
+        <div class="person">
+          <div class="person__img" aria-hidden="true"></div>
+          <div class="person__body">
+            <div class="person__name">adw. Cezary Misiewicz</div>
+            <div class="person__role">Właściciel kancelarii • Sprawy rodzinne, cywilne, karne</div>
+          </div>
+        </div>
+        <div class="person">
+          <div class="person__img" aria-hidden="true"></div>
+          <div class="person__body">
+            <div class="person__name">—</div>
+            <div class="person__role">(Miejsce na przyszłego współpracownika)</div>
+          </div>
+        </div>
+        <div class="person">
+          <div class="person__img" aria-hidden="true"></div>
+          <div class="person__body">
+            <div class="person__name">—</div>
+            <div class="person__role">(Miejsce na przyszłego współpracownika)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINIE -->
+  <section id="opinie">
+    <div class="container">
+      <div class="section__head">
+        <h2>Co mówią klienci</h2>
+        <p class="sub">Wybrane, anonimowe referencje. Faktyczne opinie publikuj zgodnie z etyką i prawem.</p>
+      </div>
+      <div class="testimonials">
+        <blockquote class="quote">„Profesjonalne podejście, szybka reakcja i świetny kontakt. Sprawa rozwodowa zakończona po naszej myśli.”<footer>– Klientka, Elbląg</footer></blockquote>
+        <blockquote class="quote">„Rzetelna analiza umowy i realne wskazówki negocjacyjne.”<footer>– Przedsiębiorca, Elbląg</footer></blockquote>
+        <blockquote class="quote">„Skuteczna obrona w sprawie karnej. Czułem się zaopiekowany.”<footer>– Klient, Elbląg</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENNIK / MODELE ROZLICZEŃ -->
+  <section id="cennik" style="background:#f8fafc">
+    <div class="container">
+      <div class="section__head">
+        <h2>Modele rozliczeń</h2>
+        <p class="sub">Przejrzyście wyjaśniamy sposób naliczania wynagrodzenia.</p>
+      </div>
+      <div class="pricing">
+        <div class="price">
+          <div class="tag">Dla jednorazowych spraw</div>
+          <h3>Ryczałt</h3>
+          <div class="val">od 600 zł</div>
+          <ul>
+            <li>Jasno określony zakres</li>
+            <li>Stała kwota wynagrodzenia</li>
+            <li>Bez niespodzianek</li>
+          </ul>
+        </div>
+        <div class="price">
+          <div class="tag">Dla firm i stałych klientów</div>
+          <h3>Abonament</h3>
+          <div class="val">od 1200 zł/mies.</div>
+          <ul>
+            <li>Pakiety godzinowe</li>
+            <li>Priorytetowa obsługa</li>
+            <li>Audyt i compliance</li>
+          </ul>
+        </div>
+        <div class="price">
+          <div class="tag">W wybranych sprawach</div>
+          <h3>Stawka godzinowa</h3>
+          <div class="val">od 300 zł/h</div>
+          <ul>
+            <li>Elastyczność</li>
+            <li>Raport czasu pracy</li>
+            <li>Rozliczenie miesięczne</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section id="blog">
+    <div class="container">
+      <div class="section__head">
+        <h2>Aktualności i porady</h2>
+        <p class="sub">Publikacje zwiększają wiarygodność i pozycjonowanie.</p>
+      </div>
+      <div class="blog">
+        <article class="post">
+          <div class="post__img" aria-hidden="true"></div>
+          <div class="post__body">
+            <div class="post__meta">12 września 2025 • Prawo pracy</div>
+            <h3>Jak skutecznie dochodzić zaległego wynagrodzenia?</h3>
+            <p>Kluczowe kroki przed procesem, wezwanie do zapłaty, dowody i mediacja.</p>
+          </div>
+        </article>
+        <article class="post">
+          <div class="post__img" aria-hidden="true"></div>
+          <div class="post__body">
+            <div class="post__meta">5 września 2025 • Prawo rodzinne</div>
+            <h3>Rozwód – 7 najczęstszych pytań i odpowiedzi</h3>
+            <p>Od rozdzielności majątkowej po ustalenie kontaktów z dzieckiem.</p>
+          </div>
+        </article>
+        <article class="post">
+          <div class="post__img" aria-hidden="true"></div>
+          <div class="post__body">
+            <div class="post__meta">28 sierpnia 2025 • Prawo cywilne</div>
+            <h3>Jak bezpiecznie podpisać umowę najmu?</h3>
+            <p>Checklista najważniejszych zapisów i zabezpieczeń dla stron.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section id="kontakt" style="background:#f8fafc">
+    <div class="container">
+      <div class="section__head">
+        <h2>Kontakt</h2>
+        <p class="sub">Umów konsultację telefonicznie lub przez formularz.</p>
+      </div>
+      <div class="contact">
+        <form id="contactForm" novalidate>
+          <label for="name">Imię i nazwisko*</label>
+          <input id="name" name="name" required placeholder="Jan Kowalski" />
+          <label for="email">E‑mail*</label>
+          <input id="email" name="email" type="email" required placeholder="jan@example.com" />
+          <label for="phone">Telefon</label>
+          <input id="phone" name="phone" placeholder="+48…" />
+          <label for="topic">Temat sprawy*</label>
+          <input id="topic" name="topic" required placeholder="Np. rozwód, umowa, spór…" />
+          <label for="msg">Wiadomość*</label>
+          <textarea id="msg" name="msg" required placeholder="Opisz krótko swoją sprawę…"></textarea>
+          <div class="consent">
+            <input id="rodo" type="checkbox" required />
+            <label for="rodo">Zapoznałem(am) się z <a href="#polityka">polityką prywatności</a> i wyrażam zgodę na przetwarzanie danych w celu kontaktu zwrotnego.</label>
+          </div>
+          <button class="btn btn--gold" type="submit" style="margin-top:12px">Wyślij wiadomość</button>
+          <p id="formStatus" class="sub" aria-live="polite" style="margin-top:8px"></p>
+        </form>
+        <div class="panel">
+          <h3 style="margin-top:0">Dane kontaktowe</h3>
+          <p><strong>Kancelaria:</strong> Kancelaria Adwokacka Misiewicz</p>
+          <p><strong>Adres:</strong> ul. 1 Maja 14, Elbląg</p>
+          <p><strong>Telefon:</strong> <a href="tel:+48607224875">+48 607 224 875</a><br>
+             <strong>E‑mail:</strong> <a href="mailto:czarekmisiewicz@gmail.com">czarekmisiewicz@gmail.com</a></p>
+          <p><strong>Godziny:</strong> Pon–Pt: 9:00–17:00 (inne terminy po umówieniu)</p>
+          <div style="height:220px;border-radius:12px;overflow:hidden;border:1px solid #22304d;margin-top:8px;display:grid;place-items:center">
+            <small>Mapa (wstaw tu iframe z Google Maps dla: ul. 1 Maja 14, Elbląg)</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POLITYKA PRYWATNOŚCI (skrót – do podmiany) -->
+  <section id="polityka">
+    <div class="container">
+      <div class="section__head">
+        <h2>Polityka prywatności (skrót)</h2>
+        <p class="sub">Zastąp poniższy skrót pełną polityką zgodną z RODO.</p>
+      </div>
+      <div class="card">
+        <p>Administratorem danych jest <strong>Kancelaria Adwokacka Misiewicz</strong>, ul. 1 Maja 14, Elbląg. Dane przetwarzane są w celu obsługi zapytań i umawiania spotkań. Masz prawo dostępu do danych i ich usunięcia. Podanie danych jest dobrowolne, ale niezbędne do kontaktu. Szczegóły w pełnej polityce prywatności.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STOPKA -->
+  <footer>
+    <div class="container">
+      <div class="foot">
+        <div>
+          <div class="brand" style="margin-bottom:8px">
+            <div class="brand__logo">§</div>
+            <div class="brand__name">Kancelaria Adwokacka Misiewicz</div>
+          </div>
+          <p>Skuteczna pomoc prawna dla klientów indywidualnych i biznesu. Transparentność, dyskrecja, efektywność.</p>
+        </div>
+        <div>
+          <h4>Nawigacja</h4>
+          <ul>
+            <li><a href="#oferta">Oferta</a></li>
+            <li><a href="#zespol">Zespół</a></li>
+            <li><a href="#opinie">Opinie</a></li>
+            <li><a href="#cennik">Cennik</a></li>
+            <li><a href="#blog">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontakt</h4>
+          <ul>
+            <li><a href="tel:+48607224875">+48 607 224 875</a></li>
+            <li><a href="mailto:czarekmisiewicz@gmail.com">czarekmisiewicz@gmail.com</a></li>
+            <li>ul. 1 Maja 14, Elbląg</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Godziny</h4>
+          <ul>
+            <li>Pon–Pt: 9:00–17:00</li>
+            <li>Sob–Nd: zamknięte</li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>© <span id="year"></span> Kancelaria Adwokacka Misiewicz</span>
+        <a href="#polityka">Polityka prywatności</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST GDPR / COOKIES -->
+  <div id="gdpr" class="toast" role="dialog" aria-live="polite" aria-label="Informacja o plikach cookies">
+    <div style="display:flex;gap:10px;align-items:flex-start">
+      <div style="font-size:18px">🍪</div>
+      <div>
+        <strong>Szanujemy Twoją prywatność</strong>
+        <p class="sub" style="margin:6px 0 0">Ta strona używa plików cookies dla podstawowych funkcji i anonimowych statystyk. Szczegóły w polityce prywatności.</p>
+        <div style="display:flex;gap:8px;margin-top:8px">
+          <button class="btn btn--gold" id="acceptCookies">Akceptuję</button>
+          <button class="btn" id="rejectCookies" style="background:#15243c;border:1px solid #304466;color:#cbd5e1">Odrzuć</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Rok w stopce
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Burger menu (mobile)
+    const burger = document.querySelector('.burger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    burger?.addEventListener('click', () => {
+      const expanded = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', String(!expanded));
+      if (mobileMenu.hasAttribute('hidden')) mobileMenu.removeAttribute('hidden');
+      else mobileMenu.setAttribute('hidden','');
+    });
+
+    // Walidacja formularzy (bez backendu – mailto)
+    function handleFormSubmit(form, statusEl){
+      form.addEventListener('submit', (e)=>{
+        e.preventDefault();
+        if(!form.checkValidity()){
+          statusEl.textContent = 'Uzupełnij wymagane pola.';
+          statusEl.style.color = '#b00020';
+          return;
+        }
+        const data = new FormData(form);
+        const pairs = [];
+        for (const [k,v] of data.entries()) { pairs.push(`${encodeURIComponent(k)}=${encodeURIComponent(v)}`); }
+        const body = pairs.join('%0D%0A');
+        window.location.href = `mailto:czarekmisiewicz@gmail.com?subject=Zapytanie%20ze%20strony&body=${body}`;
+        statusEl.textContent = 'Dziękujemy! Wiadomość została przygotowana w kliencie poczty.';
+        statusEl.style.color = '#2e7d32';
+        form.reset();
+      });
+    }
+    const contactForm = document.getElementById('contactForm');
+    const contactStatus = document.getElementById('formStatus');
+    if(contactForm && contactStatus){ handleFormSubmit(contactForm, contactStatus); }
+
+    const quickForm = document.getElementById('quickForm');
+    if(quickForm){
+      const p = document.createElement('p');
+      p.className = 'sub';
+      quickForm.appendChild(p);
+      handleFormSubmit(quickForm, p);
+    }
+
+    // Prosty baner RODO/cookies
+    const gdpr = document.getElementById('gdpr');
+    const ACCEPTED = 'gdprAccepted_v1';
+    const accepted = localStorage.getItem(ACCEPTED);
+    if(!accepted){ gdpr.classList.add('is-open'); }
+    document.getElementById('acceptCookies').addEventListener('click', ()=>{
+      localStorage.setItem(ACCEPTED, 'yes');
+      gdpr.classList.remove('is-open');
+    });
+    document.getElementById('rejectCookies').addEventListener('click', ()=>{
+      localStorage.setItem(ACCEPTED, 'no');
+      gdpr.classList.remove('is-open');
+    });
+  </script>
+</body>
+</html>
